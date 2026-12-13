@@ -3,7 +3,7 @@ name: Test
 
 on:
   push:
-    branches: [main]
+    branches: [main, deploy-prova]
   pull_request:
 
 jobs:
